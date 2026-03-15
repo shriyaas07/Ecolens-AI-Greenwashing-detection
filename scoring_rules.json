@@ -1,0 +1,21 @@
+{
+    "vague": {
+        "medium_threshold": 1,
+        "high_threshold": 3,
+        "medium_weight": 1,
+        "high_weight": 2
+    },
+    "promotional": {
+        "medium_threshold": 1,
+        "high_threshold": 3,
+        "medium_weight": 1,
+        "high_weight": 2
+    },
+    "inconsistency": {
+        "weight": 2
+    },
+    "risk_levels": {
+        "low_max": 2,
+        "medium_max": 5
+    }
+}
